@@ -15,11 +15,10 @@ import jakarta.persistence.Table;
 public class Order {
 
     public enum OrderStatus {
-        PENDIENTE,
-        CONFIRMADO,
-        ENVIADO,
-        ENTREGADO,
-        CANCELADO
+        PENDING,
+        CONFIRMED,
+        SHIPPED,
+        CANCELLED
     }
 
     @PrePersist
@@ -36,5 +35,5 @@ public class Order {
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private OrderStatus status = OrderStatus.PENDIENTE;
+    private OrderStatus status = OrderStatus.PENDING;
 }
