@@ -1,3 +1,5 @@
+package com.martinez.tienda.model;
+
 import java.math.BigDecimal;
 
 import jakarta.persistence.Column;

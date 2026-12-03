@@ -1,3 +1,5 @@
+package com.martinez.tienda.model;
+
 import java.time.LocalDateTime;
 
 import jakarta.persistence.Column;
