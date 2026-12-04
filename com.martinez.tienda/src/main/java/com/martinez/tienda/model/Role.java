@@ -1,5 +1,6 @@
 package com.martinez.tienda.model;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import jakarta.persistence.Column;
@@ -15,7 +16,7 @@ import jakarta.persistence.ManyToMany;
 public class Role {
 
     @ManyToMany(mappedBy="roles")
-    private List<AppUser> users;
+    private List<AppUser> users = new ArrayList<>();
 
     public enum RoleStatus {
         ADMIN,
